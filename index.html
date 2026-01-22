@@ -1,0 +1,26 @@
+<html>
+<body>
+
+<button onclick="showDate()">Display Date</button>
+<input type="text" id="d">
+<button onclick="fact()">Calculate Factorial</button>
+
+<script>
+function showDate() {
+    document.getElementById("d").value = new Date().toLocaleDateString();
+}
+
+function fact() {
+    var n = prompt("Enter a number to calculate its factorial:");
+    var f = 1;
+
+    for (var i = 1; i <= n; i++) {
+        f = f * i;
+    }
+
+    alert("The factorial of " + n + " is " + f);
+}
+</script>
+
+</body>
+</html>
